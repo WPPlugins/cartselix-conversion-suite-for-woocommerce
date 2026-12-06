@@ -247,7 +247,10 @@ function cartselix_render_admin_dashboard() {
 				<div style="font-size:12.5px;color:#525852;margin-top:2px;"><?php esc_html_e( '1) Toggle any modules below, 2) Customize volume discounts, cart goals, coupon code, and GDPR banner text, 3) Click Save All Cartselix Settings.', 'cartselix-conversion-suite-for-woocommerce' ); ?></div>
 			</div>
 			<div style="display:flex;gap:8px;flex-wrap:wrap;">
-				<a href="#vba-settings-anchor" class="vba-btn vba-btn-outline"><?php esc_html_e( 'Jump to Discount & Banner Settings', 'cartselix-conversion-suite-for-woocommerce' ); ?></a>
+				<a href="#vba-settings-anchor" class="vba-btn vba-btn-outline"><?php esc_html_e( 'Discount & Banner Settings', 'cartselix-conversion-suite-for-woocommerce' ); ?></a>
+				<a href="<?php echo esc_url( 'https://cartselix.pages.dev/' ); ?>" target="_blank" rel="noopener noreferrer" class="vba-btn vba-btn-outline"><?php esc_html_e( 'Live Demo & Docs', 'cartselix-conversion-suite-for-woocommerce' ); ?></a>
+				<a href="<?php echo esc_url( 'https://wordpress.org/support/plugin/cartselix-conversion-suite-for-woocommerce/reviews/#new-post' ); ?>" target="_blank" rel="noopener noreferrer" class="vba-btn vba-btn-outline"><?php esc_html_e( 'Rate on WordPress.org', 'cartselix-conversion-suite-for-woocommerce' ); ?></a>
+				<a href="<?php echo esc_url( 'https://cartselix.pages.dev/#pricing' ); ?>" target="_blank" rel="noopener noreferrer" class="vba-btn vba-btn-primary"><?php esc_html_e( 'Pro HPOS Concierge & Multi-Store', 'cartselix-conversion-suite-for-woocommerce' ); ?></a>
 			</div>
 		</section>
 

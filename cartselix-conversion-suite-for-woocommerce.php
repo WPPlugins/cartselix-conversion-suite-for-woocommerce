@@ -3,7 +3,7 @@
  * Plugin Name:       Cartselix Conversion Suite for WooCommerce
  * Plugin URI:        https://cartselix.pages.dev/
  * Description:       Modular conversion, slide cart drawer, volume quantity breaks, product bundles, photo reviews, Schema.org JSON-LD, and GDPR consent bar suite for WooCommerce.
- * Version:           1.3.0
+ * Version:           1.3.1
  * Author:            Utkarsh Yadav
  * License:           GPLv2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'CARTSELIX_VERSION', '1.3.0' );
+define( 'CARTSELIX_VERSION', '1.3.1' );
 define( 'CARTSELIX_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'CARTSELIX_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'CARTSELIX_OPTION_KEY', 'cartselix_suite_settings' );
@@ -42,10 +42,25 @@ function cartselix_uninstall_cleanup() {
 add_filter(
 	'plugin_action_links_' . plugin_basename( __FILE__ ),
 	function ( $links ) {
-		$settings_link = '<a href="' . esc_url( admin_url( 'admin.php?page=cartselix-suite' ) ) . '">' . esc_html__( 'Settings', 'cartselix-conversion-suite-for-woocommerce' ) . '</a>';
-		array_unshift( $links, $settings_link );
+		$settings_link  = '<a href="' . esc_url( admin_url( 'admin.php?page=cartselix-suite' ) ) . '">' . esc_html__( 'Settings', 'cartselix-conversion-suite-for-woocommerce' ) . '</a>';
+		$concierge_link = '<a href="' . esc_url( 'https://cartselix.pages.dev/#pricing' ) . '" target="_blank" rel="noopener noreferrer" style="font-weight:600;color:#05603a;">' . esc_html__( 'Pro Concierge', 'cartselix-conversion-suite-for-woocommerce' ) . '</a>';
+		array_unshift( $links, $settings_link, $concierge_link );
 		return $links;
 	}
+);
+
+add_filter(
+	'plugin_row_meta',
+	function ( $links, $file ) {
+		if ( plugin_basename( __FILE__ ) === $file ) {
+			$links[] = '<a href="' . esc_url( 'https://cartselix.pages.dev/' ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Docs & Live Demo', 'cartselix-conversion-suite-for-woocommerce' ) . '</a>';
+			$links[] = '<a href="' . esc_url( 'https://wordpress.org/support/plugin/cartselix-conversion-suite-for-woocommerce/' ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Support Forum', 'cartselix-conversion-suite-for-woocommerce' ) . '</a>';
+			$links[] = '<a href="' . esc_url( 'https://wordpress.org/support/plugin/cartselix-conversion-suite-for-woocommerce/reviews/#new-post' ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Rate Plugin', 'cartselix-conversion-suite-for-woocommerce' ) . '</a>';
+		}
+		return $links;
+	},
+	10,
+	2
 );
 
 /**

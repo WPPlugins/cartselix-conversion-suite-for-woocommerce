@@ -4,7 +4,7 @@ Tags: woocommerce, upsell, product bundles, cart drawer, gdpr
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -172,6 +172,9 @@ No. Storefront scripts and styles are skipped on `/checkout/`, `/my-account/`, a
 = Does Cartselix clean up its data when uninstalled? =
 Yes. Deleting the plugin from WordPress executes `uninstall.php`, which removes `cartselix_suite_settings`, `cartselix_captured_leads`, cached order transients, and scheduled WP-Cron hooks.
 
+= Where can I find live interactive demos, theme setup assistance, or multi-store support? =
+Interactive storefront and admin demos, setup documentation, and optional multi-store HPOS setup assistance are available at `https://cartselix.pages.dev/`, and community support is available in the WordPress.org support forum.
+
 == Screenshots ==
 
 1. WordPress Admin Suite (`WooCommerce -> Cartselix Suite`) showing configuration overview, 40 module toggles, category filters, and pricing/threshold settings.
@@ -179,6 +182,10 @@ Yes. Deleting the plugin from WordPress executes `uninstall.php`, which removes 
 3. Bulk CSV Review Importer (unverified review import) and Schema.org Product JSON-LD configuration panel.
 
 == Changelog ==
+
+= 1.3.1 =
+* Added direct Documentation, Support Forum, and Multi-Store HPOS Concierge links on the Plugins screen and Cartselix Suite header.
+* Verified full WordPress 7.1 and WooCommerce HPOS release metadata.
 
 = 1.3.0 =
 * Renamed plugin to Cartselix Conversion Suite for WooCommerce (`cartselix-conversion-suite-for-woocommerce`) with matching Cartselix symbols, hooks, and documentation URL.

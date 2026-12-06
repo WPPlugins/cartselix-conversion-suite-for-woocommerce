@@ -1,4 +1,4 @@
-/*! Cartselix Conversion Suite Core v1.3.0 | GPLv2+ */
+/*! Cartselix Conversion Suite Core v1.3.1 | GPLv2+ */
 (function (W, D) {
   "use strict";
   var IDS = "sticky_atc,slide_cart_drawer,countdown_timer,stock_scarcity,announcement_bar,spin_wheel,exit_intent,trust_badges,sales_popups,currency_switcher,size_chart,whatsapp_chat,back_to_top,preorder_mode,recently_viewed,related_slider,terms_checkbox,instant_search,gdpr_cookie_banner,tab_title_blinker,quantity_breaks,fbt_bundles,bogo_deals,free_gift_bar,post_purchase_upsell,tiered_cart_rewards,cart_reserved_timer,skip_to_checkout,shipping_calculator,custom_badges,photo_reviews,csv_review_importer,auto_review_request,review_carousel,product_qa,jsonld_rich_snippets,wishlist_drawer,back_in_stock_alert,ai_seo_meta,click_analytics".split(",");
